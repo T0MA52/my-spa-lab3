@@ -1,5 +1,64 @@
-# Vue 3 + Vite
+# Лабораторна робота 3 — SPA на Vite + Vue 3
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+## 📌 Мета роботи
+- Розгорнути проєкт на **Vite + Vue 3 (Composition API)**.  
+- Реалізувати **SPA** з **маршрутизацією (Vue Router)**.  
+- Створити спільний **Layout (хедер, меню, footer)**.  
+- Організувати зрозумілу структуру компонентів.  
+- Отримувати дані для списку зі статичного модуля.  
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+---
+
+## Опис застосунку
+
+У проєкті реалізовано односторінковий застосунок (SPA) з трьома основними сторінками:
+
+### 1) **Home (/)**  
+Короткий опис застосунку, його структура та функціонал.
+
+### 2) **Catalog/List (/items)**  
+Список елементів (проєктів), завантажених зі статичного модуля  
+`src/data/items.js`.
+
+### 3) **Details (/items/:id)**  
+Сторінка детального перегляду одного елемента.  
+Без редагування, лише відображення інформації.
+
+Усі переходи між сторінками виконуються **без перезавантаження сторінки**, завдяки Vue Router.
+
+---
+
+##  Структура проєкту
+
+src/
+components/
+AppHeader.vue
+AppFooter.vue
+layouts/
+MainLayout.vue
+pages/
+HomePage.vue
+ItemsListPage.vue
+ItemDetailsPage.vue
+router/
+index.js
+data/
+items.js
+App.vue
+main.js
+yaml
+
+---
+
+## Як запустити проєкт
+
+### Установка залежностей:
+```bash
+npm install
+    Запуск у режимі розробки:
+npm run dev
+    Після запуску перейти за адресою:
+http://localhost:5173/
+    Збірка та превʼю продакшн-версії
+npm run build
+npm run preview
